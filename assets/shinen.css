@@ -1,0 +1,59 @@
+/* 神縁建設合同会社さま専用：墨色×金。名刺（白い和紙に墨と金）と看板（黒に金）の2つの雰囲気を合わせる */
+body.theme-b { --bg:#fbfaf7; --tint:#f3efe6; --ink:#15181a; --sub:#5b564c; --line:#e2dac8; --dark:#0a0e10; --main:#8a6419; --accent:#8a6419; --main-l:#f1e8d3; --main-m:#d9c392; --r:0px;
+  --gold:linear-gradient(105deg,#a87722 0%,#f3d98a 32%,#c89438 55%,#f7e3a0 78%,#b07d28 100%); --g:#d9b15a;
+  --en:'Cinzel','Shippori Mincho',serif; --cta-font:'Cinzel',serif; --cta-font2:'Cinzel',serif; --cta-r:0px;
+  font-family:'Zen Kaku Gothic New','Noto Sans JP',sans-serif; letter-spacing:.04em; }
+h1,h2,h3,.logo,.footer-name,.big-quote,.st-cta-jp,.st-cta-lead { font-family:'Shippori Mincho','Yu Mincho',serif !important; font-weight:700 !important; letter-spacing:.1em; }
+.btn,.card,.tag,.chips li,.faq,.steps li,.flow-h li,.q,.a-mark,.service-card,.benefit,.jl-note,.cta-inline,.float-cta,.site-nav .nav-cta,.st-cta-btn { border-radius:0 !important; }
+.btn-main,.site-nav .nav-cta,.float-cta,.st-cta-btn:nth-child(3),.sc-main { background:var(--gold) !important; background-size:180% 100% !important; color:#17120a !important; box-shadow:none; transition:background-position .6s; }
+.btn-main:hover,.site-nav .nav-cta:hover,.st-cta-btn:nth-child(3):hover { background-position:100% 0 !important; }
+.st-cta-btn:nth-child(3) .st-circle { background:#17120a !important; color:#f3d98a !important; }
+/* ヘッダー */
+.site-header { background:rgba(10,14,16,.96); border-bottom:1px solid rgba(217,177,90,.45); }
+.logo { display:flex; align-items:center; gap:12px; color:#f2dca0; font-size:20px; }
+.logo img { width:56px; height:auto; } .logo b { font-weight:700; white-space:nowrap; } .logo small { color:#b99a55; font-size:8.5px; letter-spacing:.2em; font-weight:500; margin-top:3px; white-space:nowrap; }
+.header-tel { color:#f6ecd2; font-weight:600; } .header-tel .ic { color:var(--g); }
+.nav-btn { background:transparent; border:1px solid var(--g); border-radius:0; } .nav-btn span,.nav-btn span::before,.nav-btn span::after { background:#f3d98a; left:12px; } .nav-btn span::before,.nav-btn span::after { left:0; }
+.site-nav.many { background:#0d1214; } .site-nav.many a { color:#f3ead4; border-color:rgba(217,177,90,.22); }
+/* トップ */
+.sh-hero { position:relative; overflow:hidden; background:var(--dark); color:#fff; min-height:calc(100svh - 104px); display:flex; flex-direction:column; }
+.sh-photo { position:absolute; inset:0; } .sh-photo img { width:100%; height:100%; object-fit:cover; object-position:30% 60%; animation:zoom 14s ease-out both; filter:saturate(.7) brightness(.85); }
+.sh-photo::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,rgba(10,14,16,.55),rgba(10,14,16,.2) 45%,#0a0e10 97%),linear-gradient(90deg,rgba(10,14,16,.8) 5%,rgba(10,14,16,.2) 60%,rgba(10,14,16,.5)); }
+.sh-in { position:relative; z-index:2; flex:1; width:100%; max-width:1240px; margin:0 auto; padding:48px 24px 36px; display:grid; grid-template-columns:1.05fr .95fr; gap:30px; align-items:center; }
+.sh-en { font-family:var(--en); color:var(--g); letter-spacing:.26em; font-size:13px; margin:0 0 20px; } .sh-en::after { content:''; display:block; width:90px; height:1px; background:var(--gold); margin-top:16px; }
+.sh-hero h1 { font-size:clamp(33px,4.9vw,66px); line-height:1.6; margin:0 0 18px; text-shadow:0 2px 24px #000; white-space:nowrap; }
+.sh-lead { font-size:clamp(15px,1.5vw,17px); line-height:2.1; max-width:32em; margin-bottom:30px; text-shadow:0 1px 12px #000; }
+.sh-btns { display:flex; flex-wrap:wrap; gap:12px; }
+.sh-emblem { margin:0; } .sh-emblem img { width:min(100%,540px); margin:auto; filter:drop-shadow(0 0 40px rgba(0,0,0,.75)); animation:shIn 1.8s .2s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes shIn { from { opacity:0; transform:scale(1.1) rotate(-5deg); clip-path:circle(8% at 50% 50%); } to { opacity:1; transform:none; clip-path:circle(80% at 50% 50%); } }
+.sh-services { position:relative; z-index:2; width:100%; max-width:1240px; margin:0 auto; padding:0 24px 40px; display:grid; grid-template-columns:repeat(4,1fr); }
+.sh-services a { display:flex; align-items:center; justify-content:center; gap:16px; padding:20px 8px; color:#fff; text-decoration:none; font-family:'Shippori Mincho',serif; font-weight:700; font-size:18px; letter-spacing:.12em; border-top:1px solid rgba(217,177,90,.5); border-bottom:1px solid rgba(217,177,90,.5); position:relative; transition:background .3s; }
+.sh-services a+a::before { content:''; position:absolute; left:0; top:18px; bottom:18px; width:1px; background:rgba(217,177,90,.5); }
+.sh-services a:hover { background:rgba(217,177,90,.16); } .sh-services svg { width:44px; height:44px; color:var(--g); flex:none; }
+.sh-petal { position:absolute; z-index:1; top:-30px; width:16px; height:20px; background:var(--gold); border-radius:80% 10% 80% 20%; opacity:0; animation:shFall 13s linear infinite; pointer-events:none; }
+@keyframes shFall { 0% { transform:translate(0,0) rotate(0); opacity:0; } 8% { opacity:.85; } 80% { opacity:.6; } 100% { transform:translate(-160px,100vh) rotate(520deg); opacity:0; } }
+/* 帯・見出し */
+.mq-big { background:#0a0e10 !important; } .mq-big span { color:transparent !important; background:var(--gold); -webkit-background-clip:text; background-clip:text; font-weight:600; } .mq i { color:#8a6419; }
+.mq-line { background:#0a0e10 !important; } .mq-line span { color:#e6cd8f !important; }
+.sec-head .en,.intro>.en { color:#8a6419; font-weight:600; letter-spacing:.3em; }
+.sec-head h2::after { width:64px; height:2px; background:var(--gold); }
+.intro-bgtext { color:#f0e9d9; font-weight:500; }
+.page-head { padding:92px 0 80px; border-bottom:2px solid #b98a34; } .page-head .en { color:#e6c676; opacity:1; } .page-head-bg img { filter:saturate(.6) brightness(.8); }
+.hs { background:#0a0e10 !important; } .hs-panel { border-radius:0 !important; border-color:rgba(217,177,90,.45) !important; } .hs-panel.on { background:#15191a !important; border-color:#d9b15a !important; } .hs .en,.hs-num,.hs-val b,.hs-count { color:#e0bb66 !important; } .hs-bar i { background:var(--gold) !important; }
+.service-grid { grid-template-columns:repeat(2,1fr); } .service-card { aspect-ratio:16/10; } .service-card::after { content:''; position:absolute; inset:12px; border:1px solid rgba(243,217,138,.55); pointer-events:none; } .service-over { padding:34px; } .service-more { color:#f3d98a; }
+.service-card img,.card-img img,.split-img img,.article-img img { filter:saturate(.82) contrast(1.03); }
+.split-img::before { background:none; border:1px solid #c89a44; } .tag { background:#0a0e10; color:#f0d58c; }
+.cta-inline { background:#0a0e10 !important; border:1px solid #b98a34; } .cta-inline small { color:#e0bb66 !important; }
+.q { background:#0a0e10; color:#f0d58c; } .float-cta small { color:#4a3710; }
+.sh-plate { background:radial-gradient(circle at 50% 40%,#1b2022,#090c0e 75%); aspect-ratio:4/3; display:flex; align-items:center; justify-content:center; } .split-img .sh-plate img { width:74%; box-shadow:none; aspect-ratio:auto; filter:none; }
+.site-footer { background:#0a0e10; border-top:1px solid #b98a34; } .footer-name { color:#f0d58c; font-size:20px; } .sh-foot { width:150px; margin-bottom:14px; }
+@media (max-width:760px) { .header-tel { background:transparent !important; border:1px solid #d9b15a; border-radius:0 !important; } }
+@media (max-width:760px) {
+  .logo { font-size:16px; gap:9px; letter-spacing:.06em; } .logo img { width:46px; } .logo small { font-size:7px; letter-spacing:.12em; }
+  .sh-hero { min-height:0; } .sh-in { grid-template-columns:1fr; gap:6px; padding:16px 22px 26px; } .sh-emblem { order:-1; } .sh-emblem img { width:min(66vw,270px); }
+  .sh-photo::after { background:linear-gradient(180deg,rgba(10,14,16,.75),rgba(10,14,16,.5) 45%,#0a0e10 96%); } .sh-photo img { object-position:22% 50%; }
+  .sh-en { font-size:10px; margin-bottom:10px; } .sh-en::after { margin-top:10px; } .sh-hero h1 { font-size:min(9.4vw,38px); margin-bottom:10px; } .sh-lead { font-size:14.5px; line-height:1.95; margin-bottom:20px; }
+  .sh-services { grid-template-columns:1fr 1fr; padding:0 22px 34px; } .sh-services a { font-size:15px; gap:10px; padding:14px 4px; } .sh-services a:nth-child(3)::before { display:none; } .sh-services a:nth-child(-n+2) { border-bottom:0; } .sh-services svg { width:32px; height:32px; }
+  .service-grid { grid-template-columns:1fr; }
+}
+@media (prefers-reduced-motion:reduce) { .sh-petal { display:none; } .sh-emblem img,.sh-photo img { animation:none; } }
